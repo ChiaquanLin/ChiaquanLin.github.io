@@ -18,9 +18,10 @@ $$ V^{\pi}(s)=E_{\pi}[\sum_{k=0}^{lim} \gamma^{k} r_{t+k} | s_t=s] $$
 ## 贝尔曼方程
 
 
-$ V^{\pi}(s) = E_{\pi}[G_t | s_t=s] = E_{\pi} [r_t + \gamma r_{t+1} + {\gamma}^2 r_{t+2} + ... | s_t = s] \\
+$$ V^{\pi} (s) $$
+   $$ =  E_{\pi}[G_t | s_t=s] = E_{\pi} [r_t + \gamma r_{t+1} + {\gamma}^2 r_{t+2} + ... | s_t = s] \\
 = E_{\pi}[r_t | s_t = s] + \gamma E_{\pi}[r_{t+1} + \gamma r_{t+2} + ... | s_t = s] \\
-=r_{\pi}(s) + \gamma E_{\pi} [G_{t+1} | s_t = s] $
+=r_{\pi}(s) + \gamma E_{\pi} [G_{t+1} | s_t = s] $$
 
 其中即时奖励, 动作的不确定性平均进去
 $$ r_{\pi}(s) = \sum_{a} {\pi}(a|s) R(s, a)$$
