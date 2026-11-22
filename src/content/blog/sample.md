@@ -4,7 +4,7 @@ description: 策略采样与数据来源
 pubDate: 2026-11-16
 tags: [同策略, 异策略]
 categories: [技术]
-draft: true
+draft: false
 ---
 
 ## 行为策略与目标策略

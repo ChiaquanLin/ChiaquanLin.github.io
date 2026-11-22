@@ -4,7 +4,7 @@ description: 状态价值与贝尔曼期望方程&动作价值与贝尔曼最优
 pubDate: 2026-09-13
 tags: [状态价值, 动作价值]
 categories: [技术]
-draft: true
+draft: false
 ---
 
 ## 状态价值
