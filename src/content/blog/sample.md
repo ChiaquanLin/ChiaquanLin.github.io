@@ -1,5 +1,5 @@
 ---
-title: 强化学习之入门笔记《Hand on Modern RL》（四）
+title: 强化学习之入门笔记《Hand on Modern RL》（五）
 description: 策略采样与数据来源
 pubDate: 2026-11-16
 tags: [同策略, 异策略]
